@@ -1,0 +1,14 @@
+{
+  "name": "deploy-x-project",
+  "version": "1.0.0",
+  "description": "DeployX Platform",
+  "scripts": {
+    "dev": "concurrently \"cd deploy-x-django && .\\.venv\\Scripts\\python manage.py runserver\" \"cd frontend && npm run dev\"",
+    "install-all": "npm install && cd frontend && npm install",
+    "backend": "cd deploy-x-django && .\\.venv\\Scripts\\python manage.py runserver",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
