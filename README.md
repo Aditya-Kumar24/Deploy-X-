@@ -1,119 +1,154 @@
-# 🚀 DeployX Platform
-
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Active-success.svg" alt="Status">
-  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
-  <img src="https://img.shields.io/badge/Framework-Django_|_React-black?logo=django&logoColor=white" alt="Framework">
-  <img src="https://img.shields.io/badge/DB-SQLite_|_PostgreSQL-blue?logo=sqlite&logoColor=white" alt="Database">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,20&height=220&section=header&text=DeployX&fontSize=70&fontAlignY=35&desc=Cloud%20IDE%20%26%20Open%20Source%20Tracker&descSize=18&descAlignY=55&fontColor=ffffff&animation=fadeIn" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Seamless+GitHub+Integration;Write,+Compile,+and+Push+in+the+Cloud;Verify+Open+Source+Repositories;Next-Gen+Developer+Workflow" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Production_Ready-success.svg?style=for-the-badge" alt="Status">
+<img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License">
+<img src="https://img.shields.io/badge/Backend-Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Backend">
+<img src="https://img.shields.io/badge/Frontend-React_Vite-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Frontend">
+
 </div>
 
-<p align="center">
-  <strong>The Ultimate Open Source Contribution Tracker & Cloud IDE</strong>
-</p>
+---
 
-## 🌟 Overview
+## ⚡ Overview
 
-DeployX is a comprehensive platform designed for modern developers to track their open-source contributions, verify repositories, and write code seamlessly in the cloud. It features an integrated cloud-based IDE, allowing users to write, execute, and push code directly to their GitHub repositories without ever leaving the browser.
+**DeployX** is a comprehensive, cloud-native platform engineered for modern developers. It seamlessly bridges the gap between coding, contribution tracking, and version control. Featuring an integrated cloud-based IDE, DeployX empowers users to write, execute, and push code directly to GitHub without ever leaving the browser or needing a local development environment.
 
-Whether you're managing dozens of repositories, tracking your open-source journey, or simply need a quick sandbox to test out ideas and push them to GitHub, DeployX has you covered.
+Whether you are auditing repositories, tracking your open-source journey, or spinning up a quick sandbox to test ideas, DeployX provides a robust, zero-friction developer experience.
 
-## ⚡ Features
+---
 
-### 🔐 Secure Authentication
-- **GitHub OAuth Integration**: One-click login with GitHub to automatically sync your repositories and contribution stats.
-- **OTP-based Verification**: Secure email-based OTP registration and login.
+## 🏗️ Core Architecture & Features
 
-### 📊 Comprehensive Dashboard
-- **Contribution Tracking**: Keep an eye on your commits, pull requests, and open issues.
-- **Activity Logging**: Maintain a timeline of your pushes, repo verifications, and code executions.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 Secure Authentication & Sync</h3>
+      <ul>
+        <li><strong>GitHub OAuth:</strong> Single-click secure login linking your GitHub identity and repository metadata.</li>
+        <li><strong>Automated Sync:</strong> Real-time mapping of user commits, pull requests, and repository permissions.</li>
+        <li><strong>JWT Sessions:</strong> Secure, token-based state management across the full stack.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 Cloud IDE Engine</h3>
+      <ul>
+        <li><strong>Multi-Language Execution:</strong> Compile Python, JS, TS, Java, C++, and Go instantly via the Paiza.io API integration.</li>
+        <li><strong>Direct GitHub Push:</strong> Modify files in the browser and commit directly to specific remote branches.</li>
+        <li><strong>Code Fetching:</strong> Pull live files from any public or private repository you own directly into the editor.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Intelligent Repo Management</h3>
+      <ul>
+        <li><strong>Repo Verification Matrix:</strong> AI-driven "Health Scores" evaluating repositories based on stars, forks, license health, and issue resolution rates.</li>
+        <li><strong>Bookmark System:</strong> Pin and organize high-priority repositories for rapid access.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Contribution Dashboard</h3>
+      <ul>
+        <li><strong>Data Visualization:</strong> Keep an eye on commits, PRs, and overall open-source impact.</li>
+        <li><strong>Activity Timelines:</strong> Maintain granular logs of code executions, pushes, and verification audits.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### 💻 Built-in Online IDE
-- **Multi-Language Support**: Write code in JavaScript, Python, TypeScript, Java, C++, Go, and more.
-- **Live Code Execution**: Powered by the Paiza.io API, compile and run your code instantly.
-- **Seamless GitHub Push**: Push your code edits directly to your GitHub repositories or specific branches with just one click.
-- **Fetch from GitHub**: Pull existing files from your repos, edit them, and push updates securely.
+---
 
-### 🔍 Repository Management
-- **Repository Verification**: Instantly analyze GitHub repositories. Get an AI-driven "Health Score" based on stars, forks, issues, licenses, and recent activity.
-- **Tracked Repositories**: Bookmark and manage your most frequently visited or contributed-to repositories.
+## 🛠️ Technical Stack
 
-## 🛠️ Tech Stack
+<div align="center">
 
-**Frontend:**
-- ⚛️ React.js (Vite)
-- 🎨 Tailwind CSS / Custom UI Framework
-- 🔄 Axios for API consumption
+**Frontend Architecture**<br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,vite,js,tailwind,css&perline=6" /></a>
 
-**Backend:**
-- 🐍 Python / Django
-- 🌐 Django REST Framework
-- 🔑 JWT & GitHub OAuth for Authentication
-- 🗄️ SQLite (Development) / PostgreSQL (Production)
+**Backend & Database**<br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&perline=6" /></a>
 
-**External Services:**
-- GitHub REST API (Repo data, Commits, OAuth, File management)
-- Paiza.io API (Remote Code Execution)
+**Integrations & Tooling**<br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=github,git,nodejs,postman&perline=6" /></a>
 
-## 🚀 Getting Started
+</div>
 
-### Prerequisites
-- Node.js (v16+)
-- Python 3.9+
-- Git
+---
 
-### Installation
+## 🚀 Installation & Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Aditya-Kumar24/Deploy-X-.git
-   cd Deploy-X-
-   ```
+DeployX is built with a separated client-server architecture. You will need both the Django backend and the React frontend running simultaneously.
 
-2. **Backend Setup**
-   ```bash
-   cd deploy-x-django
-   python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-   pip install -r requirements.txt
-   python manage.py migrate
-   python manage.py runserver
-   ```
-
-3. **Frontend Setup**
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   ```
-
-4. **Environment Variables**
-   Create a `.env` file in the `deploy-x-django` directory:
-   ```env
-   JWT_SECRET=your_jwt_secret_here
-   GITHUB_CLIENT_ID=your_github_client_id
-   GITHUB_CLIENT_SECRET=your_github_client_secret
-   ```
-
-### Running the Application (One-command)
-If you have `concurrently` installed:
+### 1. Initialize Workspace
 ```bash
+git clone https://github.com/aditya-forge/Deploy-X-.git
+cd Deploy-X-
+```
+
+### 2. Backend (Django REST Framework)
+```bash
+cd deploy-x-django
+python -m venv .venv
+
+# Activate Virtual Environment
+# Windows: .venv\Scripts\activate
+# Linux/Mac: source .venv/bin/activate
+
+pip install -r requirements.txt
+
+# Setup Database & Run Server
+python manage.py migrate
+python manage.py runserver
+```
+
+### 3. Frontend (React + Vite)
+Open a new terminal window:
+```bash
+cd frontend
+npm install
 npm run dev
 ```
 
-## 🤝 Contributing
+### 4. Environment Configuration
+Create a `.env` file in the `deploy-x-django` directory and configure your GitHub OAuth keys:
+```env
+JWT_SECRET=your_super_secret_jwt_key
+GITHUB_CLIENT_ID=your_github_oauth_client_id
+GITHUB_CLIENT_SECRET=your_github_oauth_client_secret
+```
 
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+---
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+## 🤝 Contributing & Open Source
 
-## 📝 License
+DeployX thrives on community contributions. Whether it's optimizing the Django ORM queries, adding new language parsers to the IDE, or refining the React UI, your pull requests are welcome!
 
-Distributed under the MIT License. See `LICENSE` for more information.
+1. **Fork** the repository
+2. **Clone** your fork (`git clone https://github.com/your-username/Deploy-X-.git`)
+3. **Branch** off `main` (`git checkout -b feature/AmazingFeature`)
+4. **Commit** your changes (`git commit -m 'feat: Add amazing feature'`)
+5. **Push** to your branch (`git push origin feature/AmazingFeature`)
+6. Open a **Pull Request**
 
-## 📧 Contact
+---
 
-Project Link: [https://github.com/Aditya-Kumar24/Deploy-X-](https://github.com/Aditya-Kumar24/Deploy-X-)
+## 👨‍💻 Author
+
+<div align="center">
+
+**Aditya Kumar**<br/>
+*Software Engineer | Full-Stack Developer | Patent Holder*
+
+<a href="https://github.com/aditya-forge">
+  <img src="https://img.shields.io/badge/Aditya_Kumar-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
