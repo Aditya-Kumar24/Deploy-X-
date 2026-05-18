@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,20&height=220&section=header&text=DeployX&fontSize=70&fontAlignY=35&desc=Cloud%20IDE%20%26%20Open%20Source%20Tracker&descSize=18&descAlignY=55&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,20&height=220&section=header&text=DeployX&fontSize=70&fontAlignY=35&desc=Cloud%20IDE%20and%20Open%20Source%20Tracker&descSize=18&descAlignY=55&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <br/>
 
